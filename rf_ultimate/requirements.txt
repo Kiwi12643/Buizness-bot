@@ -1,0 +1,7 @@
+# RF Bot - Зависимости
+
+aiogram==2.25.1
+SQLAlchemy==2.0.23
+aiohttp==3.9.1
+certifi==2023.11.17
+magic-filter==1.0.12
